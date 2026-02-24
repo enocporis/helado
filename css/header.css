@@ -1,0 +1,13 @@
+header{
+    padding: 30px;
+    text-align: center;
+    background-image: url("../img/primer\ foto.webp");
+    
+}
+header div{
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+}

@@ -1,0 +1,14 @@
+.navbar{
+    display: flex;
+    justify-content: center;
+    background-color:rgba(70, 53, 0, 0.788);
+}
+.navbar a{
+    color:rgb(34, 39, 6);
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+}
+.navbar a:hover{
+background-color: rgba(22, 95, 0, 0.651);
+}
